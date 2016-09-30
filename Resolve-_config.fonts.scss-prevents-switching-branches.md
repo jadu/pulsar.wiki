@@ -1,6 +1,6 @@
 ## Issue
 
-When attempting to switch branches, you observe the following error:
+When attempting to switch branches, you may receive the following error:
 
 ```
 error: Your local changes to the following files would be overwritten by checkout:
