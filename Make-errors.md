@@ -1,14 +1,16 @@
-# Known working versions of dependencies
+## Known working versions of dependencies
 
-| Dependency | Version |
-| ---------- | ------- |
-| Node       | v5.8.0  |
-| Node       | v5.8.0  |
-| Node       | v5.8.0  |
-| Node       | v5.8.0  |
-| Node       | v5.8.0  |
+Constitutes a 'works on my machine' baseline.
 
-# Vagrant related issues
+| Dependency  | Version |
+| ----------- | ------- |
+| Node        | 5.8.0   |
+| NPM         | 3.7.3   |
+| ImageMagick | 6.9.5-9 |
+| PhantomJS   | 2.1.1   |
+| Ruby        | 2.3.0p0 |
+
+## Vagrant related issues
 
 When attempting to `vagrant up`, the following error is observed.
 
