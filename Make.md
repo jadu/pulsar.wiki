@@ -1,4 +1,4 @@
-The `make` command installs the local dependencies required to set up a Pulsar development environment.
+The `make` command installs the local dependencies required to set up a Pulsar development environment. [Check the file](https://github.com/jadu/pulsar/blob/develop/makefile) to see what it installs.
 
 ## Known working versions of dependencies
 
