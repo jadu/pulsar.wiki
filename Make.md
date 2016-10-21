@@ -1,3 +1,5 @@
+The `make` command installs the local dependencies required to set up a Pulsar development environment.
+
 ## Known working versions of dependencies
 
 Constitutes a 'works on my machine' baseline.
