@@ -1,3 +1,13 @@
+# Known working versions of dependencies
+
+| Dependency | Version |
+| ---------- | ------- |
+| Node       | v5.8.0  |
+| Node       | v5.8.0  |
+| Node       | v5.8.0  |
+| Node       | v5.8.0  |
+| Node       | v5.8.0  |
+
 # Vagrant related issues
 
 When attempting to `vagrant up`, the following error is observed.
