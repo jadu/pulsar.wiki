@@ -88,3 +88,29 @@ category: Components
 
 Rest of markdown goes here...
 ```
+
+# Adding switchable code examples
+
+We use a tweaked Jekyll gem to allow us to include a given code example in multiple languages (e.g.: twig & html). To add an example, create files in the following directories.
+
+*Important:* Do not include a file extension in the files you create, if you need to create an example for modals for example, your files would simply be called `modal`
+
+```
+.
+├── path/to/pulsar/
+|   └── docs/
+|       └── assets/
+|       └── code_examples/
+|           └── form_helpers/
+|           └── html_helpers/
+|               └── html/
+|                   └── your-file
+|               └── twig/
+|                   └── your-file
+```
+
+Then in your markdown file, include the code example plugin and point to your example:
+
+```
+{% code_example html_helpers/your-file %}
+```
