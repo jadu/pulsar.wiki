@@ -108,7 +108,7 @@ Regular code examples can be highlighted using markdown's triple-backtick method
 ```
    ```html
    <html></html>
-   ```
+    ```
 ```
 
 # Adding switchable code examples
