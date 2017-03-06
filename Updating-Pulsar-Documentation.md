@@ -35,7 +35,6 @@ Once this is done you can restart your local server.
 A collection is a group of pages within a common theme, like 'components', 'form helpers' and 'styleguides', categories are organised into specific directories in the `docs/` directory.
 
 ```
-```
 .
 ├── pulsar/
 |   └── docs/
