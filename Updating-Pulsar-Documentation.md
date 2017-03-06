@@ -89,9 +89,21 @@ category: Components
 Rest of markdown goes here...
 ```
 
+# Adding twig code examples
+
+Because Jekyll uses Liquid, it will choke when trying to parse Twig tags in a markup example, to get around this, wrap Twig examples with the `raw` tag.
+
+```
+    {% raw %}
+    ```twig
+    {{ my_twig_example }}
+    ```
+    {% endraw %}
+```
+
 # Syntax highlighting code examples
 
-Regular code examples can be highlighted using markdown's triple-backtick method.
+Regular code examples can be highlighted using markdown's triple-backtick method, adding the language immediately after the opening backticks.
 
 ```
    ```html
@@ -103,6 +115,8 @@ Regular code examples can be highlighted using markdown's triple-backtick method
 We use a tweaked Jekyll gem to allow us to include a given code example in multiple languages (e.g.: twig & html). To add an example, create files in the following directories.
 
 *Important:* Do not include a file extension in the files you create, if you need to create an example for modals for example, your files would simply be called `modal`
+
+Syntax highlighting is done automatically.
 
 ```
 .
