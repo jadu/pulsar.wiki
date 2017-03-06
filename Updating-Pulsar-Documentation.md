@@ -89,6 +89,15 @@ category: Components
 Rest of markdown goes here...
 ```
 
+# Syntax highlighting code examples
+
+Regular code examples can be highlighted using markdown's triple-backtick method.
+
+```
+   ```html
+   <html></html>
+```
+
 # Adding switchable code examples
 
 We use a tweaked Jekyll gem to allow us to include a given code example in multiple languages (e.g.: twig & html). To add an example, create files in the following directories.
