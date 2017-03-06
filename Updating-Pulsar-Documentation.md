@@ -9,8 +9,7 @@ cd docs/
 bundle install
 ```
 
-# Run local Jekyll server with
-
+# Run local Jekyll server
 ```
 bundle exec jekyll serve --config _config.yml,_config-local.yml
 ```
