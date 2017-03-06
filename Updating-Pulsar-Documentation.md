@@ -100,13 +100,13 @@ We use a tweaked Jekyll gem to allow us to include a given code example in multi
 ├── path/to/pulsar/
 |   └── docs/
 |       └── assets/
-|       └── code_examples/
-|           └── form_helpers/
-|           └── html_helpers/
-|               └── html/
-|                   └── your-file
-|               └── twig/
-|                   └── your-file
+|           └── code_examples/
+|               └── form_helpers/
+|               └── html_helpers/
+|                   └── html/
+|                       └── your-file
+|                   └── twig/
+|                       └── your-file
 ```
 
 Then in your markdown file, include the code example plugin and point to your example:
