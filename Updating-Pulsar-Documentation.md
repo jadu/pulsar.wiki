@@ -29,3 +29,41 @@ jekyll build && grunt gh-pages
 This will ask you for your GitHub credentials, you will need write access to the Pulsar repository to be able to publish to the `gh-pages` branch. 
 
 Once this is done you can restart your local server.
+
+# Adding pages to existing collections
+
+A collection is a group of pages within a common theme, like 'components', 'form helpers' and 'styleguides', categories are organised into specific directories in the `docs/` directory.
+
+```
+```
+.
+├── pulsar/
+|   └── docs/
+|       └── _components/
+|       └── _form-helpers/
+|       └── _layout/
+|       └── _patterns/
+|       └── _styleguides/
+```
+
+These are 'registered' with Jekyll from the `~/path/to/pulsar/docs/_config.yml` file, to add a new collection you just need to add the actual directory and its entry in the config file, choosing a suitable permalink name.
+
+```
+# Collections
+collections:
+  form-helpers:
+    output: true
+    permalink: /form-helpers/:path/
+  components:
+    output: true
+    permalink: /components/:path/
+  patterns:
+    output: true
+    permalink: /patterns/:path/
+  styleguides:
+    output: true
+    permalink: /styleguides/:path/
+  layout:
+    output: true
+    permalink: /layout/:path/
+```
