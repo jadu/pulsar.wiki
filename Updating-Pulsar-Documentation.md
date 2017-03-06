@@ -66,3 +66,25 @@ collections:
     output: true
     permalink: /layout/:path/
 ```
+
+# Jekyll FrontMatter
+
+All markdown pages need to use a frontmatter block at the start, this defines the page title, collection and the layout to use (of which there is only one for now).
+
+For example, for the Buttons page in the Components collection, you would use the following file location:
+
+```
+~/path/to/pulsar/docs/_components/buttons.md
+```
+
+With the following frontmatter at the start of the file
+
+```
+---
+layout: page
+title: Buttons
+category: Components
+---
+
+Rest of markdown goes here...
+```
