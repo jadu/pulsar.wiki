@@ -6,8 +6,8 @@ Constitutes a 'works on my machine' baseline.
 
 | Dependency  | Version |
 | ----------- | ------- |
-| Node        | 5.8.0   |
-| NPM         | 3.7.3   |
+| Node        | 6.9.2   |
+| NPM         | 4.4.4   |
 | ImageMagick | 6.9.5-9 |
 | PhantomJS   | 2.1.1   |
 | Ruby        | 2.3.0p0 |
