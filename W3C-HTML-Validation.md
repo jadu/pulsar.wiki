@@ -1,6 +1,6 @@
 ## How to use
 
-In order to improve the quality of the HTML code of Pulsar, a W3C Standards HTML Validator has been integrated into Grunt as a task ([W3C HTML Validation](https://www.npmjs.com/package/grunt-w3c-html-validation). With vagrant up, type in terminal '**grunt validate**' to produce a report for the HTML. It is especially useful when a new component is integrated in lexicon.
+In order to improve the quality of the HTML code of Pulsar, a W3C Standards HTML Validator has been integrated into Grunt as a task ([W3C HTML Validation](https://www.npmjs.com/package/grunt-w3c-html-validation)). With vagrant up, type in terminal '**grunt validate**' to produce a report for the HTML. It is especially useful when a new component is integrated in lexicon.
 
 ## Further information about how the validator works
 
