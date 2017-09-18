@@ -1,4 +1,4 @@
-Welcome to the Pulsar wiki!
+## Common tasks
 
 * [Local install](https://github.com/jadu/pulsar/wiki/Make)
 * [Updating documentation](https://github.com/jadu/pulsar/wiki/Updating-Pulsar-Documentation)
