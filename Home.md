@@ -1,4 +1,7 @@
-Welcome to the pulsar wiki!
+Welcome to the Pulsar wiki!
+
+[Local install](https://github.com/jadu/pulsar/wiki/Make)
+[Updating documentation](https://github.com/jadu/pulsar/wiki/Updating-Pulsar-Documentation)
 
 ## Code Quality
 
