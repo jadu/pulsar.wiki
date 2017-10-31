@@ -1,3 +1,5 @@
+[Official Documentation](https://jadu.github.io/pulsar/)
+
 ## Common tasks
 
 * [Local install](https://github.com/jadu/pulsar/wiki/Make)
