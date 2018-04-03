@@ -24,7 +24,7 @@ Adding new categories will require the server to be restarted, documentation for
 Because of the way we swap local config files, this works better if you just stop the local server before running this command, and starting it again afterwards.
 
 ```
-jekyll build && grunt gh-pages
+bundle exec jekyll build && grunt gh-pages
 ```
 
 This will ask you for your GitHub credentials, you will need write access to the Pulsar repository to be able to publish to the `gh-pages` branch. 
